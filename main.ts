@@ -3,10 +3,10 @@
 // Platform: Node 22 (TypeScript)
 
 const STEP_MS = 15 * 60_000;
-const BUY_PCT = 30;
+const BUY_PCT = 40;
 const SELL_PCT = 100;
 const HOLD = { action: 'hold' } as const;
-const HISTORY_LEN = 6;
+const HISTORY_LEN = 5;
 
 interface CandleRecord {
   t: number;
